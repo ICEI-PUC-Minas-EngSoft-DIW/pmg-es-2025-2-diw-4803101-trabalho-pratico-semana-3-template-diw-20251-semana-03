@@ -1,12 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Designer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <header class="header">
+    <nav class="menu">
+      <img src="https://placehold.co/200x50" class="logo" alt="Bem-vindo">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a>Trabalhos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bemvindo">
+      <article class="flex">
+        <img src="https://placehold.co/300x200" alt="Bem-vindo">
+        <div>
+          <h2>Bem-vindo ao meu portfólio</h2>
+          <p>Lorem Ipsum.</p>
+          <a href="#trabalhos"><button>Ver Trabalhos</button></a>
+        </div>
+      </article>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <article class="flex">
+        <img src="https://placehold.co/300x200" alt="foto sobre">
+        <div>
+          <h2>Sobre Mim</h2>
+          <p>Lorem Ipsum.</p>
+        </div>
+        
+      </article>
+    </section>
+
+    <section id="trabalhos" class="trabalhos">
+      <h2>Meus Projetos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://placehold.co/300x200" alt="projeto 1">
+          <p>Projeto 1</p>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/300x200" alt="projeto 2">
+          <p>Projeto 2</p>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/300x200" alt="projeto 3">
+          <p>Projeto 3</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <h2>Contato</h2>
+      <form>
+        <div class="input">
+          <input type="text" placeholder="Nome" required>
+          <input type="email" placeholder="Email" required>
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Meu Nome — Todos os direitos reservados</p>
+  </footer>
 </body>
 </html>

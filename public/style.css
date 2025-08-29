@@ -1,3 +1,179 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    background-color: aquamarine;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Nav */
+.header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.menu li {
+  margin-left: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+}
+
+.menu a:hover {
+  color: rgb(255, 162, 0);
+}
+
+/* bemvindo */
+.bemvindo {
+  padding: 2rem;
+  text-align: center;
+  background: #ffeed6;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100vw;
+}
+
+.bemvindo img {
+  max-width: 100%;
+  margin-bottom: 1rem;
+  margin-right: 1rem;
+}
+
+.bemvindo button {
+  margin-top: 1rem;
+  padding: 10px 20px;
+  background: #ffc106;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bemvindo button:hover {
+  background: #cc8b00e8;
+}
+
+/* Sobre */
+.sobre {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 2rem;
+  background: #fff;
+}
+
+.sobre article {
+  max-width: 700px;
+  text-align: center;
+}
+
+.sobre img {
+  margin-bottom: 1rem;
+  margin-right: 1rem;
+}
+
+/* Trabalhos */
+.trabalhos {
+  padding: 3rem 2rem;
+}
+
+.trabalhos .grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.trabalhos .card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.trabalhos img {
+  max-width: 100%;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+/* Contato */
+.contato {
+  padding: 3rem 2rem;
+  background: #f0f0f0;
+  text-align: center;
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  max-width: 400px;
+  margin: auto;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+.input {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.contato input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contato button {
+  width: 5rem;
+  align-self: center;
+  padding: 10px;
+  background: #ffc106;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contato button:hover {
+  background: #cc8b00e8;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #fff;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #666;
 }
