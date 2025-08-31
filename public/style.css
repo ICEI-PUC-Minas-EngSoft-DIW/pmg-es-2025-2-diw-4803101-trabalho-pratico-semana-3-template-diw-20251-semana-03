@@ -1,3 +1,219 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: aquamarine;
+    background-color: #F0EAD6;
+    font-family: Arial, sans-serif;
+    color: #5C3A21;
+}
+
+.logo img {
+    max-width: 100px;
+    width: auto;
+    display: block;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #6A7F93;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #F0EAD6;
+}
+
+.btn-registrar {
+    background-color: #C3B37D;
+    color: #A54B3B !important;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Banner Principal */
+.banner {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    background-image: url('https://picsum.photos/id/1083/1600/600');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+.banner-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Títulos das Seções */
+.titulo-secao {
+    color: #C3B37D;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Contêiner de Cards */
+.card-container,
+.card-container-pequeno {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+/* Estilo de cada Card */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex: 1 1 300px;
+}
+
+.card-pequeno {
+    flex: 1 1 200px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content h3 {
+    color: #A54B3B;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.card-content p {
+    color: #5C3A21;
+}
+
+/* Botão "Ver Mais" */
+.btn-vermais {
+    display: block;
+    margin: 20px auto 40px;
+    width: 150px;
+    text-align: center;
+    background-color: #C3B37D;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-vermais:hover {
+    background-color: #A54B3B;
+}
+
+/* Eventos e Depoimentos (seções de colunas) */
+.eventos-e-depoimentos {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.coluna-eventos,
+.coluna-depoimentos {
+    flex: 1;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.coluna-eventos .titulo-secao,
+.coluna-depoimentos .titulo-secao {
+    text-align: left;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.conteudo-card-eventos,
+.conteudo-card-depoimentos {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.aviso-evento {
+    font-style: italic;
+    color: #5C3A21;
+}
+
+/* Rodapé */
+.rodape-azul {
+    background-color: #007BA7;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
 }
